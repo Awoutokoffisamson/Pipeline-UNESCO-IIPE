@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Contient les résultats de l'appariement algorithmique (Record Linkage). Ces bases fusionnent les données SIGE et Solde. Elles incluent de nouvelles variables telles que les scores de distance de Levenshtein et les flags de certitude d'appariement.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

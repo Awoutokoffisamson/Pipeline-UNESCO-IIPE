@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Dossier abritant les algorithmes avancés d'imputation des valeurs manquantes, conditionnés par les diagnostics établis à l'étape précédente. L'objectif est de restituer la puissance statistique tout en préservant la distribution et la variance originelles des données.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Ce dossier principal est dédié à l'hébergement de l'ensemble du flux de données de l'étude IIPE-UNESCO. Il est strictement partitionné pour respecter les standards de reproductibilité et de sécurité. Les données y transitent de leur état brut (Raw) vers leur état final prêt à l'analyse (Clean), en passant par des étapes de structuration intermédiaires.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

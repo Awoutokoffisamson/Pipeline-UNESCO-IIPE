@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+La 'Master Database' définitive. Cette base est le panel ou la coupe transversale prête à être ingérée par les routines de modélisation économétrique (Diff-in-Diff, effets fixes). Elle représente la source de vérité finale de l'étude.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

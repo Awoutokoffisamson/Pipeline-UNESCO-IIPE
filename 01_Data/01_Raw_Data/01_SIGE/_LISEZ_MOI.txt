@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Héberge les exports bruts du Système d'Information pour la Gestion de l'Éducation (SIGE). Il s'agit typiquement de fichiers Excel ou CSV régionaux distincts avec des nomenclatures hétérogènes. Ces fichiers seront appelés par les macros locales STATA lors de la phase ETL.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

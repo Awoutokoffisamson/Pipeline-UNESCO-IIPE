@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Stocke les bases de données d'enquêtes ponctuelles ou structurelles (ex: enquêtes auprès des ménages, évaluations standardisées de type PASEC) utilisées pour enrichir l'analyse principale.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

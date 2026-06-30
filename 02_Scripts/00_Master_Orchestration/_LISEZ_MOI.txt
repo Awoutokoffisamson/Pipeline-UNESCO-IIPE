@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Le cœur névralgique de l'architecture. Ce dossier abrite le script master (par exemple `master.do`). Son rôle exclusif est d'orchestrer l'exécution séquentielle de tous les autres scripts du pipeline, de l'installation des packages nécessaires jusqu'à la définition des macros globales de chemin d'accès. Il garantit la reproductibilité totale du projet d'un simple clic.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

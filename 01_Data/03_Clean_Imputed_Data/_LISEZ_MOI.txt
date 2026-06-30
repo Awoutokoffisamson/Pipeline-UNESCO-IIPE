@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Ce sous-dossier constitue l'aboutissement du travail de traitement. Il héberge les bases de données finalisées, apurées et dont les valeurs manquantes ont été traitées scientifiquement. C'est l'input exclusif de la phase de modélisation économétrique.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

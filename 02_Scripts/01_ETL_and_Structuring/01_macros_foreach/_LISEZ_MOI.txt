@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Contient les scripts STATA exploitant intensivement les boucles 'foreach' et les macros (locales/globales) pour itérer automatiquement sur les multiples fichiers régionaux (SIGE) et réaliser une consolidation (append) massive et automatisée sans intervention manuelle.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

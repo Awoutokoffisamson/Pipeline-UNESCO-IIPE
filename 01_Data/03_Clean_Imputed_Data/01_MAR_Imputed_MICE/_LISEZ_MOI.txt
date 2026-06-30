@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Héberge les bases de données dont les valeurs manquantes ont été considérées comme 'Missing At Random' (MAR). Elles ont été soumises à l'algorithme MICE (Multiple Imputation by Chained Equations), garantissant la robustesse des variances lors des futures régressions.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

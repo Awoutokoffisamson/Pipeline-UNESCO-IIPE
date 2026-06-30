@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Scripts chargés de l'application rigoureuse du dictionnaire de données. Ils uniformisent la nomenclature des variables, gèrent l'encodage des caractères, attribuent les labels et préparent la base consolidée pour les phases d'appariement.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

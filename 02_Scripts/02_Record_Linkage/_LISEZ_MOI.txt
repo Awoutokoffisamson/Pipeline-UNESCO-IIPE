@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Dossier regroupant les routines d'appariement de bases de données (Record Linkage) déployées pour pallier l'absence d'un identifiant unique fiable et universel entre les systèmes d'information (ex: SIGE vs Solde).
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

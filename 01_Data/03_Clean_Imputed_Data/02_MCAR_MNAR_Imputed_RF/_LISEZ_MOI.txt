@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Héberge les bases de données imputées par des approches non paramétriques (algorithmes de Machine Learning de type Random Forest), utilisées pour traiter les mécanismes de non-réponse complexes ou non aléatoires (MNAR).
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

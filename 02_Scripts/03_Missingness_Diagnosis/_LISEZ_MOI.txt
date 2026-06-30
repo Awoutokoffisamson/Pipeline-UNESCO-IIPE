@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Scripts consacrés à l'analyse approfondie et au diagnostic statistique des valeurs manquantes. L'objectif est de refuser l'imputation naïve et d'établir un diagnostic rigoureux du mécanisme de non-réponse avant tout traitement.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

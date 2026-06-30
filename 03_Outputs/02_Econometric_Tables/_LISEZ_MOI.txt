@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Dossier accueillant les tableaux de résultats des régressions économétriques. Ces tableaux sont générés automatiquement par des commandes STATA spécialisées (telles que 'estout' ou 'outreg2'), produisant directement des fichiers formatés pour une intégration native sous LaTeX ou Word.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

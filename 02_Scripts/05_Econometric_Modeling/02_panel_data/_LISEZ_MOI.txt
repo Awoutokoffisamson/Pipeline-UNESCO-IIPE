@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Scripts dédiés à l'économétrie des données de panel (ex: effets fixes, effets aléatoires). Ces modèles exploitent la dimension temporelle de la 'Master Database' pour neutraliser l'hétérogénéité inobservable des entités (écoles, régions).
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

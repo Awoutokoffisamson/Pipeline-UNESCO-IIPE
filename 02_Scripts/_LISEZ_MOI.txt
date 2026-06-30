@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Ce répertoire centralise l'intelligence analytique du projet. Il regroupe l'intégralité du code source STATA développé pour le pipeline de données. L'architecture est modulaire : chaque dossier correspond à une étape conceptuelle spécifique, évitant ainsi les scripts monolithiques et facilitant la collaboration et le débogage.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

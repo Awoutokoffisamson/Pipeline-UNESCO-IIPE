@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Ce sous-dossier stocke les données transitoires. Il sert de point de sauvegarde (checkpoint) entre les différentes étapes gourmandes en calcul (comme le fuzzy matching). Cela permet de ne pas avoir à relancer l'ETL complet en cas de modification de la modélisation en aval.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

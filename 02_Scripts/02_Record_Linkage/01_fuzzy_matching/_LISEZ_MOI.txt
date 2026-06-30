@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Scripts implémentant les algorithmes de correspondances floues (Fuzzy Matching). Ces routines visent à identifier les entités (enseignants, établissements) similaires à travers différentes bases, en maximisant la sensibilité sans dégrader la spécificité.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Dossier centralisant l'intégralité des livrables finaux du projet. Ce dossier est alimenté de manière 100% automatisée par les scripts STATA, ce qui garantit qu'aucun tableau ou graphique n'est généré manuellement. La reproductibilité est ainsi totale.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

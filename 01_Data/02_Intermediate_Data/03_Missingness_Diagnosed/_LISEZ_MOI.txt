@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Bases de données enrichies par la cartographie des valeurs manquantes. Chaque observation y est flaggée selon la probabilité que la non-réponse appartienne à un mécanisme MCAR, MAR ou MNAR, suite aux tests statistiques (Test de Little et modèles logistiques).
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

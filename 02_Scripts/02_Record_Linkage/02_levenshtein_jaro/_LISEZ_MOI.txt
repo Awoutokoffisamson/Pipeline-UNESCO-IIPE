@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Routines spécifiques dédiées au calcul mathématique des distances entre chaînes de caractères (Distance de Levenshtein, Jaro-Winkler). Ces scripts établissent des scores de similarité pour trancher sur la validité des appariements.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

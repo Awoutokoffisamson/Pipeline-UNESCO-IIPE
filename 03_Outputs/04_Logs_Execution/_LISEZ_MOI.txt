@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Dossier critique pour l'auditabilité du projet. Il stocke les fichiers logs STATA (fichiers .log ou .smcl) capturant la trace exacte de chaque exécution du master script. Ces logs permettent de vérifier le bon déroulement du pipeline, la gestion des erreurs et l'intégrité du processus de traitement.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

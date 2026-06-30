@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Héberge les extractions brutes issues de la Direction de la Solde du Ministère. Ce fichier contient la masse salariale et les informations administratives des enseignants, nécessitant souvent des traitements lourds de nettoyage textuel.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

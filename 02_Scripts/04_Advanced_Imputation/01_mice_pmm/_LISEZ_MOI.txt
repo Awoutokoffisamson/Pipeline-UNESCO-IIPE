@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Scripts implémentant l'algorithme MICE (Multiple Imputation by Chained Equations) couplé à la méthode PMM (Predictive Mean Matching). Ces routines sont mobilisées spécifiquement lorsque le mécanisme diagnostiqué est de type MAR.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.

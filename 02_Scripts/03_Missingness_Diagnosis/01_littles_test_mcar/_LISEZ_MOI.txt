@@ -1,0 +1,6 @@
+ROLE ET CONTENU DE CE DOSSIER :
+=========================================
+Routines exécutant le Test de Little pour évaluer formellement l'hypothèse MCAR (Missing Completely At Random). Ce script pose le fondement statistique de la stratégie d'imputation qui sera adoptée en aval.
+=========================================
+
+Note : Conformément aux standards de versionnage, les fichiers de données brutes et intermédiaires, ainsi que le code source final, ne sont intégrés à ce dépôt public qu'à l'issue de l'accord de confidentialité avec l'IIPE-UNESCO.
